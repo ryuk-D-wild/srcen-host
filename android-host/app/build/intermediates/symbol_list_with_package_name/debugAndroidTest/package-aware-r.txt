@@ -1,0 +1,3 @@
+com.screenshare.host.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

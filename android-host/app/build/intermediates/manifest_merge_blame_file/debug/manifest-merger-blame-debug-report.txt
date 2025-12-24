@@ -1,0 +1,168 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.screenshare.host"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Network Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:7:5-67
+12-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:7:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:8:5-79
+13-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:8:22-76
+14
+15    <!-- Foreground Service Permission (required for Android 9+) -->
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:11:5-77
+16-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:11:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+17-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:12:5-94
+17-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:12:22-91
+18
+19    <!-- POST_NOTIFICATIONS for Android 13+ -->
+20    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+20-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:15:5-77
+20-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:15:22-74
+21
+22    <permission
+22-->[androidx.core:core:1.12.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\2dc2bd493ed5840620b7930747b9e44b\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.screenshare.host.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.12.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\2dc2bd493ed5840620b7930747b9e44b\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.12.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\2dc2bd493ed5840620b7930747b9e44b\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.screenshare.host.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.12.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\2dc2bd493ed5840620b7930747b9e44b\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.12.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\2dc2bd493ed5840620b7930747b9e44b\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:17:5-47:19
+29        android:name="com.screenshare.host.ScreenShareApp"
+29-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:18:9-39
+30        android:allowBackup="false"
+30-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:19:9-36
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.12.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\2dc2bd493ed5840620b7930747b9e44b\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:icon="@mipmap/ic_launcher"
+34-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:20:9-43
+35        android:label="@string/app_name"
+35-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:21:9-41
+36        android:roundIcon="@mipmap/ic_launcher_round"
+36-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:22:9-54
+37        android:supportsRtl="true"
+37-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:23:9-35
+38        android:theme="@style/Theme.ScreenShare"
+38-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:24:9-49
+39        android:usesCleartextTraffic="true" >
+39-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:25:9-44
+40
+41        <!-- Main Activity -->
+42        <activity
+42-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:29:9-38:20
+43            android:name="com.screenshare.host.MainActivity"
+43-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:30:13-41
+44            android:exported="true"
+44-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:31:13-36
+45            android:launchMode="singleTop"
+45-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:32:13-43
+46            android:theme="@style/Theme.ScreenShare" >
+46-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:33:13-53
+47            <intent-filter>
+47-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:34:13-37:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:35:17-69
+48-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:35:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:36:17-77
+50-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:36:27-74
+51            </intent-filter>
+52        </activity>
+53
+54        <!-- Screen Capture Foreground Service -->
+55        <service
+55-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:41:9-45:63
+56            android:name="com.screenshare.host.service.ScreenCaptureService"
+56-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:42:13-57
+57            android:enabled="true"
+57-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:43:13-35
+58            android:exported="false"
+58-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:44:13-37
+59            android:foregroundServiceType="mediaProjection" />
+59-->C:\Users\Mi\Desktop\New folder\android-host\app\src\main\AndroidManifest.xml:45:13-60
+60
+61        <provider
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\32f2f678e2e5783ec670332b2da994f9\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+62            android:name="androidx.startup.InitializationProvider"
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\32f2f678e2e5783ec670332b2da994f9\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+63            android:authorities="com.screenshare.host.androidx-startup"
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\32f2f678e2e5783ec670332b2da994f9\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+64            android:exported="false" >
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\32f2f678e2e5783ec670332b2da994f9\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+65            <meta-data
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\32f2f678e2e5783ec670332b2da994f9\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\32f2f678e2e5783ec670332b2da994f9\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+67                android:value="androidx.startup" />
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\32f2f678e2e5783ec670332b2da994f9\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\8d686dff3e92fbb8045cc9a215a6f710\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+69-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\8d686dff3e92fbb8045cc9a215a6f710\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+70                android:value="androidx.startup" />
+70-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\8d686dff3e92fbb8045cc9a215a6f710\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+73                android:value="androidx.startup" />
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+74        </provider>
+75
+76        <receiver
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+77            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+78            android:directBootAware="false"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+79            android:enabled="true"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+80            android:exported="true"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+81            android:permission="android.permission.DUMP" >
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+83                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+86                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+89                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+92                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mi\.gradle\caches\9.0-milestone-1\transforms\f626d8124ef91ac78ef0f0073ab6d473\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+93            </intent-filter>
+94        </receiver>
+95    </application>
+96
+97</manifest>

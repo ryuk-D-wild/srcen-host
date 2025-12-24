@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Remote Screen Viewer - Secure, consent-based screen monitoring">
+    <title>Remote Screen Viewer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                    </svg>
+                </div>
+                <span>ScreenShare</span>
+            </div>
+            <div class="header-status" id="connectionStatus">
+                <span class="status-dot offline"></span>
+                <span class="status-text">Disconnected</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Connect Panel -->
+            <div class="connect-panel" id="connectPanel">
+                <div class="panel-card">
+                    <div class="panel-header">
+                        <h1>Remote Screen Viewer</h1>
+                        <p>Enter a session ID to view a shared screen</p>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="sessionInput">Session ID</label>
+                        <input 
+                            type="text" 
+                            id="sessionInput" 
+                            placeholder="Enter 8-character code"
+                            maxlength="8"
+                            autocomplete="off"
+                            spellcheck="false"
+                        >
+                        <div class="input-hint">Get this code from the host device</div>
+                    </div>
+                    
+                    <button class="btn btn-primary" id="connectBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+                            <polyline points="10 17 15 12 10 7"/>
+                            <line x1="15" y1="12" x2="3" y2="12"/>
+                        </svg>
+                        Connect
+                    </button>
+                    
+                    <div class="divider">
+                        <span>or</span>
+                    </div>
+                    
+                    <button class="btn btn-secondary" id="createSessionBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"/>
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                        Create New Session
+                    </button>
+                </div>
+                
+                <!-- Session Created Modal -->
+                <div class="modal" id="sessionModal">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h2>Session Created</h2>
+                            <button class="modal-close" id="closeModal">&times;</button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="session-info">
+                                <div class="info-row">
+                                    <span class="info-label">Session ID</span>
+                                    <div class="info-value code" id="modalSessionId">--------</div>
+                                </div>
+                                <div class="info-row">
+                                    <span class="info-label">Host Token</span>
+                                    <div class="info-value code small" id="modalHostToken">--------------------------------</div>
+                                </div>
+                            </div>
+                            <div class="modal-note">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <line x1="12" y1="16" x2="12" y2="12"/>
+                                    <line x1="12" y1="8" x2="12.01" y2="8"/>
+                                </svg>
+                                <p>Enter the Session ID and Host Token in the Android app to start sharing.</p>
+                            </div>
+                            <button class="btn btn-primary" id="copySessionBtn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                                </svg>
+                                Copy to Clipboard
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Viewer Panel -->
+            <div class="viewer-panel" id="viewerPanel" style="display: none;">
+                <div class="viewer-header">
+                    <div class="viewer-info">
+                        <span class="session-badge" id="currentSession">Session: --------</span>
+                        <span class="viewer-status" id="viewerStatus">Waiting for host...</span>
+                    </div>
+                    <button class="btn btn-danger btn-small" id="disconnectBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"/>
+                            <line x1="6" y1="6" x2="18" y2="18"/>
+                        </svg>
+                        Disconnect
+                    </button>
+                </div>
+                
+                <div class="screen-container" id="screenContainer">
+                    <div class="waiting-overlay" id="waitingOverlay">
+                        <div class="waiting-content">
+                            <div class="spinner"></div>
+                            <h3>Waiting for Host</h3>
+                            <p>The host device hasn't started sharing yet</p>
+                        </div>
+                    </div>
+                    <canvas id="screenCanvas"></canvas>
+                </div>
+                
+                <div class="viewer-footer">
+                    <div class="stats">
+                        <span id="fpsCounter">0 FPS</span>
+                        <span id="resolution">-</span>
+                    </div>
+                    <div class="controls">
+                        <button class="btn-icon" id="fullscreenBtn" title="Fullscreen">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="15 3 21 3 21 9"/>
+                                <polyline points="9 21 3 21 3 15"/>
+                                <line x1="21" y1="3" x2="14" y2="10"/>
+                                <line x1="3" y1="21" x2="10" y2="14"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>🔒 Secure & Encrypted • Consent-Based Monitoring • No Data Storage</p>
+        </footer>
+
+        <!-- Toast Notifications -->
+        <div class="toast-container" id="toastContainer"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_bg_live_indicator.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/bg_live_indicator.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/layout_activity_main.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_ic_info.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_bg_button_primary.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_ic_warning.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_bg_dot_live.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/bg_dot_live.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_ic_screen_share.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/ic_screen_share.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_bg_button_danger.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/bg_button_danger.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_bg_icon_primary.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/bg_icon_primary.xml"
+    },
+    {
+        "merged": "com.screenshare.host.app-merged_res-34:/drawable_ic_stop.xml.flat",
+        "source": "com.screenshare.host.app-main-36:/drawable/ic_stop.xml"
+    }
+]
